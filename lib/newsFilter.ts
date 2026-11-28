@@ -23,6 +23,7 @@ const positiveKeywords: KeywordRule[] = [
 
   { keyword: "github", score: 7 },
   { keyword: "open source", score: 7 },
+  { keyword: "npm", score: 8 },
 
   { keyword: "security", score: 6 },
   { keyword: "developer", score: 6 },
