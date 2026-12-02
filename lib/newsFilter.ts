@@ -10,7 +10,6 @@ const positiveKeywords: KeywordRule[] = [
   { keyword: "javascript", score: 9 },
   { keyword: "python", score: 9 },
 
-  
   { keyword: "artificial intelligence", score: 8 },
   { keyword: "large language model", score: 9 },
   { keyword: "llm", score: 9 },
@@ -21,7 +20,7 @@ const positiveKeywords: KeywordRule[] = [
   { keyword: "ai model", score: 5 },
   { keyword: "ai", score: 5 },
 
-  { keyword: "github", score: 7 },
+  { keyword: "github", score: 8 },
   { keyword: "open source", score: 7 },
   { keyword: "npm", score: 8 },
   { keyword: "developer tools", score: 9 },
