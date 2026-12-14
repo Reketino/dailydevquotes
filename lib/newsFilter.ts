@@ -42,7 +42,7 @@ const positiveKeywords: KeywordRule[] = [
   { keyword: "release", score: 6 },
   { keyword: "launch", score: 5 },
   { keyword: "new version", score: 6 },
-  { keyword: "update", score: 5 },
+  { keyword: "update", score: 3 },
   { keyword: "announces", score: 4 },
 
   { keyword: "security vulnerability", score: 10 },
