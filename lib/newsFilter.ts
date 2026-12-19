@@ -38,7 +38,6 @@ const positiveKeywords: KeywordRule[] = [
   { keyword: "developer", score: 6 },
   { keyword: "software", score: 5 },
   { keyword: "programming", score: 5 },
-  { keyword: "code", score: 4 },
   { keyword: "cve", score: 10 },
   { keyword: "exploit", score: 8 },
 
@@ -47,8 +46,6 @@ const positiveKeywords: KeywordRule[] = [
   { keyword: "new version", score: 6 },
   { keyword: "update", score: 3 },
   { keyword: "announces", score: 3 },
-
-  
 ];
 
 const negativeKeywords: KeywordRule[] = [
