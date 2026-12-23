@@ -35,6 +35,7 @@ const positiveKeywords: KeywordRule[] = [
   
   { keyword: "security vulnerability", score: 12 },
   { keyword: "vulnerability", score: 9 },
+  { keyword: "cybersecurity", score: 7 },
   { keyword: "cve", score: 10 },
   { keyword: "exploit", score: 8 },
 
