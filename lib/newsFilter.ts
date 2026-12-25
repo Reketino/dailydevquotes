@@ -60,7 +60,7 @@ function matchesKeyword(title: string, keyword: string) {
   }
 
   if (keyword === "llm") {
-    
+    return /\bllm\b/.test(title);
   }
 
   return title.includes(keyword);
