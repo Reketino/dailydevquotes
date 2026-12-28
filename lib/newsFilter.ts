@@ -66,6 +66,19 @@ function matchesKeyword(title: string, keyword: string) {
   return title.includes(keyword);
 }
 
+function getKeyWordMatches(
+  title: string,
+  keywords: KeywordRule[],
+): KeywordRule[] {
+  const matches = keywords.filter((item) => 
+  matchesKeyword(title, item.keyword),
+  );
+
+  return matches.filter((item) => {
+    
+  })
+}
+
 export function isDevNews(title: string) {
   const t = title.toLowerCase();
 
