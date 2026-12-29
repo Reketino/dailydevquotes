@@ -76,7 +76,7 @@ function getKeyWordMatches(
 
   return matches.filter((item) => {
     
-  })
+  });
 }
 
 export function isDevNews(title: string) {
