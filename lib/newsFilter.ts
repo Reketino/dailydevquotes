@@ -75,7 +75,7 @@ function getKeyWordMatches(
   );
 
   return matches.filter((item) => {
-    
+    const isCoveredByLongerKeyword = matches.some
   });
 }
 
