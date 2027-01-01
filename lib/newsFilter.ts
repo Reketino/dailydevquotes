@@ -75,7 +75,10 @@ function getKeyWordMatches(
   );
 
   return matches.filter((item) => {
-    const isCoveredByLongerKeyword = matches.some
+    const isCoveredByLongerKeyword = matches.some(
+      (other) =>
+        other.keyword.length > item.keyword.length 
+    )
   });
 }
 
